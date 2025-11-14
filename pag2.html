@@ -1,0 +1,58 @@
+<!DOCTYPE html> <!-- Declaração do documento HTML5 (Requisito 12: validação e estrutura) -->
+<html lang="pt-BR"> <!-- Elemento raiz com idioma definido para português do Brasil -->
+
+<head>
+  <meta charset="UTF-8"> <!-- Codificação UTF-8 para caracteres especiais (Requisito 12) -->
+  <title>Opinião</title> <!-- Título da página -->
+  <link rel="stylesheet" href="estilo.css"> <!-- Link para arquivo CSS único (Requisito 1,9) -->
+</head>
+
+<body>
+  <header> <!-- Cabeçalho da página com menu de navegação (Requisito 2,3) -->
+    <nav> <!-- Navegação semântica -->
+      <ul> <!-- Lista do menu -->
+        <li><a href="index.html">Início</a></li> <!-- Link para página inicial -->
+        <li><a href="pag1.html">Tendências</a></li> <!-- Link para página de tendências -->
+        <li class="ativo"><a href="pag2.html">Opinião</a></li> <!-- Link ativo destacado (Requisito 3) -->
+        <li><a href="pag3.html">Calculadora</a></li> <!-- Link para página da calculadora -->
+      </ul>
+    </nav>
+  </header>
+
+  <main> <!-- Conteúdo principal da página (Requisito 2: conteúdo principal) -->
+    <h1>Formulário de Opinião</h1> <!-- Título principal da página -->
+    <form onsubmit="return validarFormulario()"> <!-- Formulário com validação JS (Requisito 6: validação via JS) -->
+      <label>Nome: <input type="text" id="nome"></label><br> <!-- Campo para nome do usuário -->
+      <label>Email: <input type="text" id="email"></label><br> <!-- Campo para e-mail do usuário -->
+      <label>Sexo: <!-- Grupo de botões rádio para sexo (Requisito 7: inputs variados) -->
+        <input type="radio" name="sexo" value="M">Masculino
+        <input type="radio" name="sexo" value="F">Feminino
+      </label><br>
+      <label>Preferências: <!-- Checkboxes para preferências de estilo (Requisito 7) -->
+        <input type="checkbox" value="Casual">Casual
+        <input type="checkbox" value="Formal">Formal
+        <input type="checkbox" value="Urbano">Urbano
+      </label><br>
+      <label>Estado: <!-- Select para estado (Requisito 7) -->
+        <select id="estado">
+          <option value="">Selecione</option> <!-- Opção vazia para obrigatoriedade -->
+          <option>SP</option>
+          <option>RJ</option>
+          <option>MG</option>
+          <option>Outros</option>
+        </select>
+      </label><br>
+      <label>Mensagem:<br> <!-- Texto para mensagem do usuário -->
+        <textarea id="mensagem"></textarea> <!-- Campo de texto multilinha -->
+      </label><br>
+      <input type="submit" value="Enviar"> <!-- Botão para enviar o formulário -->
+    </form>
+  </main>
+
+  <footer> <!-- Rodapé simples com texto -->
+    <p>Envie sua opinião - Moda & Beleza</p>
+  </footer>
+
+  <script src="codigo.js"></script> <!-- Inclusão do arquivo JavaScript único (Requisito 1) -->
+</body>
+</html>

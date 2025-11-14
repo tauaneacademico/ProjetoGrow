@@ -1,0 +1,262 @@
+/* Reset básico e box model consistente */
+/* Remove margens e preenchimentos padrão e define box-sizing para border-box, garantindo que padding e border façam parte da largura/altura */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo geral do corpo da página */
+/* Define fonte padrão, fundo em degradê rosa, cor do texto roxo escuro, altura mínima da tela, layout flexível em coluna e espaçamento entre linhas */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* fonte legível e moderna */
+  background: linear-gradient(135deg, #fce4ec, #f8bbd0); /* fundo degradê (Requisito 9: design com cores) */
+  color: #4a148c; /* cor roxa para texto */
+  min-height: 100vh; /* altura mínima igual à altura da viewport */
+  display: flex; /* usa flexbox para layout */
+  flex-direction: column; /* itens empilhados verticalmente */
+  line-height: 1.6; /* espaçamento entre linhas */
+}
+
+/* Cabeçalho fixo com sombra */
+/* Define cabeçalho com layout flex, alinhamento vertical, padding, cor branca, sombra, fixação no topo e transição suave */
+header {
+  display: flex; /* layout flexível */
+  align-items: center; /* centraliza verticalmente */
+  padding: 20px 40px; /* espaçamento interno */
+  background-color: #fff; /* fundo branco */
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12); /* sombra leve */
+  position: sticky; /* fixo ao rolar */
+  top: 0; /* fixa no topo da tela */
+  z-index: 100; /* fica acima de outros elementos */
+  transition: background-color 0.3s ease; /* transição suave */
+}
+
+/* Logo do site */
+/* Define altura máxima, margem à direita, display, cursor e transição para efeito hover */
+.logo {
+  max-height: 70px; /* limita altura da logo */
+  margin-right: 30px; /* espaço entre logo e navegação */
+  display: block; /* exibe como bloco */
+  filter: none; /* sem filtro */
+  cursor: pointer; /* cursor muda para indicar clicável */
+  transition: transform 0.3s ease; /* transição para transformação */
+}
+
+/* Efeito hover na logo */
+/* Aumenta a logo levemente ao passar o mouse */
+.logo:hover {
+  transform: scale(1.05); /* aumenta 5% */
+}
+
+/* Navegação */
+/* Lista horizontal sem marcadores, espaçamento entre itens */
+nav ul {
+  display: flex; /* lista em linha */
+  list-style: none; /* remove marcadores */
+  gap: 30px; /* espaço entre itens */
+}
+
+/* Estilo dos links do menu */
+/* Cor, peso, sem sublinhado, padding, borda arredondada e transição */
+nav ul li a {
+  color: #880e4f; /* roxo escuro */
+  font-weight: 700; /* negrito */
+  text-decoration: none; /* sem sublinhado */
+  padding: 10px 18px; /* espaçamento interno */
+  border-radius: 10px; /* cantos arredondados */
+  transition: background-color 0.3s ease, color 0.3s ease; /* transições suaves */
+  display: inline-block; /* para aplicar padding */
+  font-size: 1.05rem; /* tamanho da fonte */
+}
+
+/* Estilo para o item ativo do menu e hover */
+/* Fundo rosa escuro, texto branco e sombra para destaque */
+nav ul li.ativo a,
+nav ul li a:hover {
+  background-color: #ad1457; /* rosa forte */
+  color: #fff; /* branco */
+  box-shadow: 0 4px 12px rgba(173, 20, 87, 0.5); /* sombra */
+}
+
+/* Conteúdo principal */
+/* Limita largura, centraliza, padding, fundo rosa claro, borda arredondada, sombra e centraliza texto */
+main {
+  max-width: 700px; /* largura máxima (Requisito 9: max-width) */
+  margin: 50px auto; /* centraliza horizontalmente e espaçamento superior */
+  padding: 30px; /* espaçamento interno */
+  background-color: #fff0f6; /* fundo rosa bem claro */
+  border-radius: 20px; /* cantos arredondados */
+  box-shadow: 0 8px 25px rgba(233, 30, 99, 0.15); /* sombra rosa suave */
+  text-align: center; /* centraliza texto */
+}
+
+/* Formulário */
+/* Layout flex em coluna, centralizado, com espaçamento entre campos */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Estilo dos labels */
+/* Bloco, largura total com limite, texto alinhado à esquerda, negrito */
+label {
+  display: block;
+  width: 100%;
+  max-width: 400px; /* limita largura do label */
+  text-align: left;
+  font-weight: bold;
+}
+
+/* Inputs e selects */
+/* Largura total, padding, margem superior, borda cinza clara e cantos arredondados */
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Área de texto */
+/* Altura fixa e redimensionável verticalmente */
+textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+/* Botões */
+/* Margem, padding, fundo rosa escuro, texto branco, sem borda, cantos arredondados, cursor pointer, negrito e transição */
+button,
+input[type="submit"] {
+  margin: 8px;
+  padding: 10px 15px;
+  background-color: #ad1457;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+/* Efeito hover nos botões */
+/* Fundo rosa mais escuro */
+button:hover,
+input[type="submit"]:hover {
+  background-color: #880e4f;
+}
+
+/* Tabela */
+/* Centralizada, sem espaçamento entre células, largura 80%, fundo branco, sombra, borda arredondada e overflow oculto */
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 80%;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Destacar a primeira linha da tabela (cabeçalho) */
+/* Fundo rosa e texto roxo escuro, negrito */
+table tr:first-child th {
+  background-color: #f8bbd0;
+  color: #4a148c;
+  font-weight: bold;
+}
+
+/* Sublinha a última linha da tabela */
+/* Text-decoration underline para a última linha */
+table tr:last-child td {
+  text-decoration: underline;
+}
+
+/* Estilização das células da tabela */
+/* Padding e borda inferior */
+table th,
+table td {
+  padding: 12px;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Lista ordenada (exemplo tendências) */
+/* Inline-block, fundo branco, padding, borda arredondada, sombra, texto alinhado à esquerda, margem superior */
+ol {
+  display: inline-block;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  margin-top: 10px;
+}
+
+/* Rodapé */
+/* Texto centralizado, padding, fundo rosa claro, cor roxa escura e negrito */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #f8bbd0;
+  color: #4a148c;
+  font-weight: bold;
+}
+
+/* Resultado da calculadora ou processamento */
+/* Margem superior, tamanho da fonte aumentado, negrito e cor roxa */
+#resultado {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #4a148c;
+}
+
+/* Seção de tendências */
+/* Centraliza texto e margem superior */
+.tendencias {
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* Controle dos botões de tendência */
+/* Margem vertical */
+.controle-tendencias {
+  margin: 15px 0;
+}
+
+/* Espaçamento horizontal dos botões */
+.controle-tendencias button {
+  margin: 0 8px;
+}
+
+/* Lista de tendências - container flex para centralizar */
+.lista-tendencias {
+  display: flex;
+  justify-content: center;
+}
+
+/* --- SELETOR CSS COM 4 NÍVEIS --- */
+/* Altera estilo dos itens da lista de tendências, para atender requisito 10 */
+/* Seleciona os <li> dentro de ol com id "lista", dentro de div com classe "lista-tendencias", dentro da section com classe "tendencias" dentro da tag main */
+main section.tendencias div.lista-tendencias ol#lista li {
+  color: #ad1457; /* cor rosa forte */
+  font-weight: bold; /* negrito */
+  font-size: 1.2rem; /* fonte maior */
+  background-color: #fce4ec; /* fundo rosa claro */
+  padding: 6px; /* espaçamento interno */
+  border-radius: 5px; /* cantos arredondados */
+  margin-bottom: 6px; /* espaçamento entre itens */
+}
+
+/* Explicação dos níveis do seletor acima: */
+/* main — 1º nível */
+/* section.tendencias — 2º nível */
+/* div.lista-tendencias — 3º nível */
+/* ol#lista — 4º nível */
+/* li — 5º nível */

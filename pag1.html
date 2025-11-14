@@ -1,0 +1,59 @@
+<!DOCTYPE html> <!-- Declaração do documento HTML5 (Requisito 12: validação e estrutura) -->
+<html lang="pt-BR"> <!-- Elemento raiz com idioma definido para português do Brasil -->
+
+<head>
+  <meta charset="UTF-8"> <!-- Codificação UTF-8 para caracteres especiais (Requisito 12) -->
+  <title>Tendências</title> <!-- Título da página -->
+  <link rel="stylesheet" href="estilo.css"> <!-- Link para arquivo CSS único (Requisito 1,9) -->
+</head>
+
+<body>
+  <header> <!-- Cabeçalho da página contendo menu de navegação (Requisito 2,3) -->
+    <nav> <!-- Navegação semântica -->
+      <ul> <!-- Lista do menu -->
+        <li><a href="index.html">Início</a></li> <!-- Link para página inicial -->
+        <li class="ativo"><a href="pag1.html">Tendências</a></li> <!-- Link ativo destacado (Requisito 3) -->
+        <li><a href="pag2.html">Opinião</a></li> <!-- Link para página de opinião -->
+        <li><a href="pag3.html">Calculadora</a></li> <!-- Link para página da calculadora -->
+      </ul>
+    </nav>
+  </header>
+
+  <main> <!-- Conteúdo principal da página (Requisito 2: conteúdo principal) -->
+    <section> <!-- Seção da tabela de estilos (Requisito 4: tabela 4x4 com destaque) -->
+      <h1>Tabela de Estilos</h1> <!-- Título da seção -->
+      <button onclick="mudarCoresTabela()">Mudar Cores</button> <!-- Botão que chama função JS para alterar cor da tabela (Requisito 4: dinamismo JS) -->
+      <table id="tabela"> <!-- Tabela com id para seleção via JS -->
+        <tr><th>Estilo</th><th>Cor</th><th>Material</th><th>Detalhes</th></tr> <!-- Cabeçalho da tabela (linha 1 destacada via CSS) -->
+        <tr><td>Casual</td><td>Azul</td><td>Jeans</td><td>Botões metálicos</td></tr> <!-- Linha 2 -->
+        <tr><td>Chique</td><td>Preto</td><td>Seda</td><td>Renda</td></tr> <!-- Linha 3 -->
+        <tr><td>Esportivo</td><td>Vermelho</td><td>Malha</td><td>Logos</td></tr> <!-- Linha 4 -->
+        <tr><td>Festa</td><td>Dourado</td><td>Veludo</td><td>Brilhos</td></tr> <!-- Linha 5 (última linha destacada via CSS) -->
+      </table>
+    </section>
+
+    <section class="tendencias"> <!-- Seção das tendências em lista ordenada (Requisito 5: lista ordenada com 5 itens e ordenação dinâmica) -->
+      <h2>Tendências em Ordem</h2> <!-- Subtítulo da seção -->
+      <div class="controle-tendencias"> <!-- Container para botões de ordenação -->
+        <button onclick="ordenarLista('asc')">Ordem Crescente</button> <!-- Botão para ordenar a lista em ordem crescente (Requisito 5) -->
+        <button onclick="ordenarLista('desc')">Ordem Decrescente</button> <!-- Botão para ordenar a lista em ordem decrescente (Requisito 5) -->
+      </div>
+      <div class="lista-tendencias"> <!-- Container para a lista ordenada -->
+        <ol id="lista"> <!-- Lista ordenada com id para manipulação JS -->
+          <li>Oversized</li> <!-- Item 1 -->
+          <li>Alfaiataria</li> <!-- Item 2 -->
+          <li>Transparência</li> <!-- Item 3 -->
+          <li>Animal Print</li> <!-- Item 4 -->
+          <li>Minimalismo</li> <!-- Item 5 -->
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer> <!-- Rodapé simples com nome do site e ano -->
+    <p>Moda & Beleza 2025</p>
+  </footer>
+
+  <script src="codigo.js"></script> <!-- Inclusão do arquivo JavaScript único (Requisito 1) -->
+</body>
+</html>

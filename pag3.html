@@ -1,0 +1,52 @@
+<!DOCTYPE html> <!-- Declaração do tipo de documento HTML5 (Requisito 12: validação e estrutura) -->
+<html lang="pt-BR"> <!-- Elemento raiz, idioma definido para português do Brasil -->
+
+<head>
+  <meta charset="UTF-8"> <!-- Definição da codificação UTF-8 (Requisito 12) -->
+  <title>Calculadora</title> <!-- Título da página -->
+  <link rel="stylesheet" href="estilo.css"> <!-- Link para o arquivo único de estilo CSS (Requisito 1) -->
+</head>
+
+<body>
+  <header> <!-- Cabeçalho contendo menu de navegação (Requisito 2,3) -->
+    <nav> <!-- Elemento semântico para navegação -->
+      <ul> <!-- Lista para itens do menu -->
+        <li><a href="index.html">Início</a></li> <!-- Link para página inicial -->
+        <li><a href="pag1.html">Tendências</a></li> <!-- Link para página de tendências -->
+        <li><a href="pag2.html">Opinião</a></li> <!-- Link para página de opinião -->
+        <li class="ativo"><a href="pag3.html">Calculadora</a></li> <!-- Link ativo destacado via CSS (Requisito 3) -->
+      </ul>
+    </nav>
+  </header>
+
+  <main> <!-- Conteúdo principal da página (Requisito 2) -->
+    <h2>Calcule aqui suas medidas que achar necessário :) </h2> <!-- Título da seção -->
+    <br> <!-- Espaçamento -->
+    <br> <!-- Espaçamento -->
+
+    <!-- Campo para entrada do primeiro número, aceita somente números (Requisito 7) -->
+    <label>Número 1: <input type="number" id="n1"></label><br> 
+
+    <!-- Campo para entrada do segundo número, aceita somente números (Requisito 7) -->
+    <label>Número 2: <input type="number" id="n2"></label><br> 
+
+    <!-- Botões que acionam funções JavaScript para cada operação matemática (Requisito 7,8) -->
+    <button onclick="calcular('soma')">Somar</button>
+    <button onclick="calcular('subtrair')">Subtrair</button>
+    <button onclick="calcular('multiplicar')">Multiplicar</button>
+    <button onclick="calcular('dividir')">Dividir</button>
+    <button onclick="calcular('potencia')">Potência</button>
+    <button onclick="calcular('raiz')">Raiz</button>
+    <button onclick="calcular('fatorial')">Fatorial</button>
+
+    <p id="resultado"></p> <!-- Local onde o resultado do cálculo será exibido dinamicamente (Requisito 7,8) -->
+  </main>
+
+  <footer> <!-- Rodapé simples com texto -->
+    <p>Ferramenta útil - Moda & Beleza</p>
+  </footer>
+
+  <script src="codigo.js"></script> <!-- Inclusão do arquivo único JavaScript para funcionalidade (Requisito 1) -->
+</body>
+</html>
+
